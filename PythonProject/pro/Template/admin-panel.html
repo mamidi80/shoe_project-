@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Product</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 40px;
+        }
+
+        form {
+            background-color: #fff;
+            padding: 25px 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 300px;
+            margin: auto;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #4285f4;
+            border: none;
+            color: white;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #357ae8;
+        }
+    </style>
+</head>
+<body>
+
+<form action= ./insertt method="post">
+    {% csrf_token %}
+
+    <label for="size">Size:</label>
+    <input type="text" id="size" name="ss" placeholder="Enter size">
+
+    <label for="color">Color:</label>
+    <input type="text" id="color" name="cc" placeholder="Enter color">
+
+    <label for="price">Price:</label>
+    <input type="text" id="price" name="pp" placeholder="Enter price">
+
+    <label for="availability">Availability:</label>
+    <input type="text" id="availability" name="aa" placeholder="Enter availability">
+
+    <button type="submit">Add</button>
+</form>
+
+</body>
+</html>

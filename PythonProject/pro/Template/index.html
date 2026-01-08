@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shoe Store Advertisement</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+
+    header {
+      background: #333;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      position: relative;
+    }
+
+    .admin-button {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      padding: 8px 16px;
+      background-color: #dc3545;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 14px;
+      transition: background-color 0.3s;
+    }
+
+    .admin-button:hover {
+      background-color: #a82833;
+    }
+
+    .advertisement {
+      display: flex;
+      flex-wrap: wrap;
+      background: white;
+      margin: 20px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+    }
+
+    .advertisement img {
+      max-width: 100%;
+      height: auto;
+      margin-right: 20px;
+      border-radius: 8px;
+    }
+
+    .ad-text {
+      max-width: 500px;
+    }
+
+    .table-section {
+      margin: 20px;
+      background: white;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    table th,
+    table td {
+      border: 1px solid #ccc;
+      padding: 12px;
+      text-align: center;
+    }
+
+    table th {
+      background-color: #333;
+      color: white;
+    }
+
+    table tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    @media (max-width: 768px) {
+      .advertisement {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .advertisement img {
+        margin: 0 0 20px 0;
+      }
+
+      .admin-button {
+        top: 10px;
+        right: 10px;
+        font-size: 12px;
+        padding: 6px 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Step Into Style</h1>
+    <p>Discover comfort and fashion in every step.</p>
+    <a href="admin-panel" class="admin-button">Admin Panel</a>
+  </header>
+
+  <section class="advertisement">
+    <img src="https://static.vecteezy.com/system/resources/previews/037/247/996/non_2x/ai-generated-shoes-store-advertisment-background-with-copy-space-free-photo.jpg" alt="Stylish Shoe" />
+    <div class="ad-text">
+      <h2>UltraFlex Runner</h2>
+      <p>
+        The perfect blend of support, style, and performance. Great for
+        runners and everyday wear.
+      </p>
+    </div>
+  </section>
+
+  <section class="table-section">
+    <h3>Available Sizes and Colors</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Size</th>
+          <th>Color</th>
+          <th>Price (USD)</th>
+          <th>Availability</th>
+          <th>Update Status</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+      <tbody>
+      {% for an in shoe %}
+        <tr>
+          <td>{{an.Id}}</td>
+          <td>{{an.Size}}</td>
+          <td>{{an.Color}}</td>
+          <td>{{an.Price}}</td>
+          <td>{{an.Availability}}</td>
+          <td><button><a href="/editcourse/{{an.Id}}">Update</a></button></td>
+          <td><button><a href="/deletecourse/{{an.Id}}">delete</a></button></td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </section>
+
+</body>
+</html>

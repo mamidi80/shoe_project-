@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form method="post" action="/savecourse/{{shoe.Id}}">
+  {% csrf_token %}
+
+  <label for="size">Size:</label>
+  <input type="text" value={{shoe.Size}} id="size" name="Size" placeholder="Enter size">
+
+  <label for="color">Color:</label>
+  <input type="text" value={{shoe.Color}} id="color" name="Color" placeholder="Enter color">
+
+  <label for="price">Price:</label>
+  <input type="text" value={{shoe.Price}} id="price" name="Price" placeholder="Enter price">
+
+  <label for="availability">Availability:</label>
+  <input type="text" value={{shoe.Availability}} id="availability" name="Availability" placeholder="Enter availability">
+
+  <button type="submit">Add</button>
+</form>
+</body>
+</html>

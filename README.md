@@ -18,25 +18,6 @@ The project is intended as a beginner-friendly CRUD application demonstrating Dj
 - Django template-based user interface
 - Static CSS styling
 - Django ORM for database operations
-
----
-
-# Screenshots
-
-If screenshots are available, place them inside a folder such as:
-
-```
-screenshots/
-```
-
-Then reference them here, for example:
-
-```
-screenshots/home.png
-screenshots/admin-panel.png
-screenshots/edit-page.png
-```
-
 ---
 
 # System Architecture
@@ -433,7 +414,7 @@ Mamidi Joseph
 **GitHub**
 
 ```
-https://github.com/mamidi80
+https://github.com/mamidi-joseph
 ```
 
 **LinkedIn**
